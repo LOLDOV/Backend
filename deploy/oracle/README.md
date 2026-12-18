@@ -6,6 +6,7 @@
 - 데모 사이트: https://loldov.vercel.app (서버가 닫혀도 볼 수 있는 보기 전용 사이트)
 - 서버: Oracle Cloud 도쿄, VM.Standard.E5.Flex (2 OCPU / 16GB), Ubuntu 24.04 x86
 - 구성: `uvicorn`(127.0.0.1:8000, systemd `loldov` 서비스) ← `Caddy`(80/443, HTTPS 자동 발급)
+- Gemini 키: 무료 등급 (2026-12-18부터, 결제 없는 AI Studio 프로젝트에서 발급. 서버 `~/loldov/AI/.env`)
 - 코드: `/home/ubuntu/loldov/{AI,Backend,Frontend}` (GitHub 클론), 가상환경 `/home/ubuntu/loldov/.venv`
 
 `sslip.io`는 IP를 이름으로 바꿔 주는 무료 DNS라 도메인 없이 HTTPS를 쓸 수 있다. IP가 바뀌면 주소도 바뀐다.
