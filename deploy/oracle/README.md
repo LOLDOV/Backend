@@ -3,6 +3,7 @@
 맥북 없이 항상 접속되는 고정 주소로 웹사이트를 띄운다.
 
 - 주소: https://168-110-28-55.sslip.io
+- 데모 사이트: https://loldov.vercel.app (서버가 닫혀도 볼 수 있는 보기 전용 사이트)
 - 서버: Oracle Cloud 도쿄, VM.Standard.E5.Flex (2 OCPU / 16GB), Ubuntu 24.04 x86
 - 구성: `uvicorn`(127.0.0.1:8000, systemd `loldov` 서비스) ← `Caddy`(80/443, HTTPS 자동 발급)
 - 코드: `/home/ubuntu/loldov/{AI,Backend,Frontend}` (GitHub 클론), 가상환경 `/home/ubuntu/loldov/.venv`

@@ -63,6 +63,10 @@ RIOT_API_KEY=RGAPI-...               # developer.riotgames.com 개발 키, 24시
 
 고정 주소 https://168-110-28-55.sslip.io 는 Oracle Cloud 서버에서 돈다. 설치·코드 반영 방법은 [deploy/oracle/README.md](deploy/oracle/README.md).
 
+데모 사이트: https://loldov.vercel.app
+
+> 서버 크레딧(Oracle Cloud 체험 토큰) 문제로 서버가 닫히는 경우가 있어, 서버 없이도 볼 수 있는 보기 전용 데모 사이트를 따로 만들었다. 예시 경기 5개의 리포트(장면별 코칭·교전 차트·데스 장면 코칭)와 시연 영상을 볼 수 있고, 영상 업로드·분석과 질의응답은 서버가 필요해 빠져 있다.
+
 ## API
 
 | 메서드 | 경로 | 설명 |
